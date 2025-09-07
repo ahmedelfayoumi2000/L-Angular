@@ -1,0 +1,13 @@
+<div class="d-flex justify-content-center">
+
+
+  <!--  -->
+
+     <app-create-hero {heroAdded= "heroAdded($event)"}></app-create-hero>
+
+      <app-hero-item *ngFor="let hero of heroesList; let i = index" [heroData]="hero"></app-hero-item>
+
+  </div>
+<!-- </div> -->
+
+

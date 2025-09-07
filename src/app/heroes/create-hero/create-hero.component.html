@@ -1,0 +1,26 @@
+<p>
+  create-hero works!
+</p>
+
+<div class="pct-2 ">
+    <div class="mt-2">
+      <span>Name</span>
+      <input type="text" class= "form-control" [(ngModel)]="name" >
+    </div>
+
+    <div class="mt-2">
+      <span>Age</span>
+      <input type="text" class= "form-control " [(ngModel)]="age">
+    </div>
+
+    <div class="mt-2">
+      <select class="formControl mt-3" [(ngModel)]="gender">
+      <option value="male" [ngValue]="'male'">male</option>
+      <option value="female" [ngValue]="'female'">female</option>
+      </select>
+    </div>
+
+
+    <button class="btn btn-primary mt-1 " [disabled]="name === ''? true : false "
+     (click)="onAddNewHero()">Add Hero</button>
+</div>
